@@ -1,0 +1,5 @@
+Sistema deve ter essas três opções: depósito, saque e extrato;
+Deve ser possível depositar só valores positivos;
+O sistema deve limitar 3 saques diários com o valor de R$ 500 por saque;
+O saldo não pode ser menor que o saque;
+Sempre exibir o valor no final do extrato no formato R$ xxx.xx;
